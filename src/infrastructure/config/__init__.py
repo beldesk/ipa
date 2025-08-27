@@ -1,0 +1,1 @@
+"""Configuration module for JIRA Resource Allocation System"""

@@ -1,0 +1,1 @@
+"""Email templates module for notification formatting"""

@@ -1,0 +1,1 @@
+"""Base agents module for MCP protocol and agent communication"""

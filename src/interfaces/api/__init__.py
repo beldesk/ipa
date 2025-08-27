@@ -1,0 +1,1 @@
+"""API endpoints module for the JIRA Resource Allocation System"""

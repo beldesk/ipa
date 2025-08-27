@@ -1,0 +1,1 @@
+"""Models module for JIRA Resource Allocation System"""

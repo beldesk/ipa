@@ -1,0 +1,61 @@
+app/
+├── __init__.py
+├── main.py                    # FastAPI application entry point
+├── config/
+│   ├── __init__.py
+│   ├── settings.py           # Configuration management
+│   └── database.py           # Database configuration
+├── mcp_servers/              # MCP Server implementations
+│   ├── __init__.py
+│   └── jira/
+│       ├── __init__.py
+│       ├── server.py         # JIRA MCP Server
+│       └── client.py         # JIRA MCP Client
+├── agents/
+│   ├── __init__.py
+│   ├── base/
+│   │   ├── __init__.py
+│   │   ├── mcp_protocol.py   # Model Context Protocol base classes
+│   │   └── agent_base.py     # Base agent class
+│   ├── jira_connector/
+│   │   ├── __init__.py
+│   │   ├── agent.py          # JIRA Connector Agent (MCP-enabled)
+│   │   └── models.py         # JIRA data models
+│   ├── resource_allocation/
+│   │   ├── __init__.py
+│   │   ├── agent.py          # Resource Allocation Agent (AI)
+│   │   ├── llm_interface.py  # Hugging Face LLM interface
+│   │   └── decision_engine.py # Decision making logic
+│   └── notification/
+│       ├── __init__.py
+│       ├── agent.py          # Notification Agent
+│       ├── email_service.py  # Email service implementation
+│       └── templates/        # Email templates
+├── services/
+│   ├── __init__.py
+│   ├── orchestrator.py       # Main orchestration service
+│   └── monitoring.py         # System monitoring
+├── models/
+│   ├── __init__.py
+│   ├── database.py           # SQLAlchemy models
+│   └── schemas.py            # Pydantic schemas
+├── utils/
+│   ├── __init__.py
+│   ├── logger.py            # Logging configuration
+│   └── helpers.py           # Utility functions
+└── api/
+    ├── __init__.py
+    ├── endpoints/
+    │   ├── __init__.py
+    │   ├── health.py        # Health check endpoints
+    │   ├── agents.py        # Agent management endpoints
+    │   └── monitoring.py    # Monitoring endpoints
+    └── middleware.py        # Custom middleware
+
+tests/                       # Test files and validation scripts
+├── test_mcp_integration.py  # MCP integration tests
+└── validate_mcp_syntax.py   # Syntax validation script
+
+docs/                        # Documentation
+├── JIRA_MCP_SERVER.md       # MCP Server guide
+└── LLAMAINDEX_GUIDE.md      # LlamaIndex integration guide

@@ -1,0 +1,1 @@
+"""Notification Agent module for email notifications and communication"""
